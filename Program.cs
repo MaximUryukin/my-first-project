@@ -3,6 +3,6 @@ class Program
 { 
     static void Main() 
     { 
-        Console.WriteLine("Hello, GitHub!"); 
+        Console.WriteLine("Welcome to my project!"); 
     } 
 }
